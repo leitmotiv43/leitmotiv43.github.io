@@ -1,189 +1,286 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NOVA FUSE — Gizlilik Politikası / Privacy Policy</title>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gizlilik Politikası / Privacy Policy — Relax IPTV Player</title>
     <style>
-      :root {
-        color-scheme: dark light;
-        --bg: #0b1020;
-        --card: #121a2e;
-        --text: #eef2ff;
-        --muted: #94a3b8;
-        --accent: #38bdf8;
-        --border: rgba(148, 163, 184, 0.2);
-      }
-      @media (prefers-color-scheme: light) {
         :root {
-          --bg: #f8fafc;
-          --card: #ffffff;
-          --text: #0f172a;
-          --muted: #475569;
-          --accent: #0284c7;
-          --border: rgba(15, 23, 42, 0.12);
+            --bg: #0a0e17;
+            --surface: #121826;
+            --border: #25324b;
+            --primary: #38bdf8;
+            --text: #f1f5f9;
+            --muted: #94a3b8;
         }
-      }
-      body {
-        margin: 0;
-        padding: 24px 16px 48px;
-        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-        background: var(--bg);
-        color: var(--text);
-        line-height: 1.6;
-      }
-      main {
-        max-width: 780px;
-        margin: 0 auto;
-        background: var(--card);
-        border: 1px solid var(--border);
-        border-radius: 16px;
-        padding: 28px 24px;
-      }
-      h1 {
-        margin-top: 0;
-        font-size: 1.65rem;
-        line-height: 1.25;
-      }
-      h2 {
-        margin-top: 24px;
-        font-size: 1.15rem;
-        color: var(--accent);
-      }
-      p,
-      li {
-        color: var(--text);
-        font-size: 0.95rem;
-      }
-      .meta {
-        color: var(--muted);
-        font-size: 0.85rem;
-        margin-bottom: 20px;
-      }
-      hr {
-        border: none;
-        border-top: 1px solid var(--border);
-        margin: 28px 0;
-      }
+
+        @media (prefers-color-scheme: light) {
+            :root {
+                --bg: #f8fafc;
+                --surface: #ffffff;
+                --border: #e2e8f0;
+                --primary: #0284c7;
+                --text: #0f172a;
+                --muted: #475569;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 36px 20px 64px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: 28px;
+            text-wrap: balance;
+        }
+
+        h2 {
+            margin: 22px 0 8px;
+            font-size: 18px;
+            color: var(--primary);
+            text-wrap: balance;
+        }
+
+        p,
+        li {
+            color: var(--muted);
+            font-size: 15px;
+            text-wrap: pretty;
+        }
+
+        strong {
+            color: var(--text);
+        }
+
+        .meta {
+            font-size: 13px;
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .lang-nav {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 18px;
+            flex-wrap: wrap;
+        }
+
+        .lang-pill {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        a {
+            color: var(--primary);
+        }
     </style>
-  </head>
-  <body>
-    <main>
-      <h1>NOVA FUSE — Gizlilik Politikası</h1>
-      <p class="meta">Son Güncelleme: 11 Aralık 2026 • Paket Kimliği: com.novafuse.game</p>
+</head>
 
-      <p>
-        NOVA FUSE gizliliğinize saygı duyar. Bu politika, oyunu oynarken hangi verilerin işlendiğini
-        ve hangi üçüncü taraf hizmetlerin kullanıldığını şeffaf biçimde açıklar.
-      </p>
+<body>
+    <main class="container">
+        <div class="lang-nav">
+            <a class="lang-pill" href="#tr">Türkçe</a>
+            <a class="lang-pill" href="#en">English</a>
+            <a class="lang-pill" href="./index.html">Ana Sayfa / Home</a>
+        </div>
 
-      <h2>1. Cihazda Saklanan Veriler</h2>
-      <p>
-        Oyun ilerlemeniz, yüksek skorlarınız, kozmetik tercihleriniz, Yıldız Tozu (✦) bakiyeniz ve
-        ayarlarınız varsayılan olarak cihazınızın yerel depolamasında saklanır.
-      </p>
+        <article class="card" id="tr">
+            <h1>Gizlilik Politikası (TR)</h1>
+            <p class="meta">Uygulama: <strong>Relax IPTV Player</strong> (<code>com.relax.iptvplayer</code>) • Son
+                Güncelleme: 11.11.2026</p>
 
-      <h2>2. Sıralama ve Bulut Eşitleme (Supabase)</h2>
-      <ul>
-        <li>
-          <strong>Dereceli Günlük Sıralama:</strong> Skor gönderdiğinizde seçtiğiniz Pilot Adı,
-          anonim rastgele oyuncu kimliği (UUID), skor ve tekrar oynatma (replay) doğrulama kaydı
-          sunucuya iletilir.
-        </li>
-        <li>
-          <strong>Çapraz Platform Eşitleme:</strong> İsteğe bağlı eşitleme kodu oluşturduğunuzda,
-          kodun SHA-256 özeti ile profil yedeğiniz saklanır.
-        </li>
-      </ul>
+            <p>
+                Bu gizlilik politikası, <strong>Relax IPTV Player</strong> Android ve Android TV uygulamasını
+                kullandığınızda
+                verilerin nasıl işlendiğini şeffaf biçimde açıklar.
+            </p>
 
-      <h2>3. Reklamlar ve İzin Yönetimi (Google AdMob &amp; UMP)</h2>
-      <p>
-        Android uygulamasında isteğe bağlı ödüllü reklamlar ve seyrek oyun sonu geçiş reklamları
-        Google AdMob aracılığıyla sunulur. Avrupa Ekonomik Alanı (EEA) ve ilgili bölgelerde Google
-        User Messaging Platform (UMP) izin formu gösterilir; tercihlerinizi oyun içindeki
-        <em>Ayarlar → Reklam ve Gizlilik Tercihleri</em> menüsünden istediğiniz zaman
-        değiştirebilirsiniz.
-      </p>
+            <h2>1. Uygulamanın Niteliği ve İçerik Politikası</h2>
+            <p>
+                Relax IPTV Player yalnızca teknik bir medya oynatıcıdır. Uygulama hiçbir canlı TV kanalı, film, dizi,
+                yayın akışı veya M3U çalma listesi sağlamaz, barındırmaz veya satmaz. Kullanıcıların uygulamaya kendi
+                yasal kaynaklarından eklediği içeriklerin telif ve hukuki sorumluluğu tamamen kullanıcının kendisine
+                aittir.
+            </p>
 
-      <h2>4. Google Play Games ve Google Play Billing</h2>
-      <p>
-        Google Play Games hesabınızla giriş yapmayı seçerseniz başarımlar, liderlik tabloları ve
-        bulut kayıtları Google Play hizmetleri üzerinden işlenir. Tek seferlik Kozmik Destekçi
-        satın alımları Google Play Billing tarafından güvenle yürütülür; ödeme kartı bilgileriniz
-        tarafımızca görülmez veya saklanmaz.
-      </p>
+            <h2>2. Cihaz İçi Saklanan Veriler (Sunucuya Gönderilmez)</h2>
+            <ul>
+                <li>Eklediğiniz M3U URL'leri, yerel <code>.m3u</code> dosyaları ve Xtream sunucu/kullanıcı bilgileriniz,
+                </li>
+                <li>Favori listeleriniz, izleme geçmişiniz, yarıda kalan yayın konumlarınız ve EPG hatırlatıcılarınız,
+                </li>
+                <li>Ebeveyn kontrolü PIN kodunuz, tema ve dil tercihleriniz</li>
+            </ul>
+            <p>
+                <strong>yalnızca kendi cihazınızın yerel depolama alanında (Room veritabanı ve
+                    SharedPreferences)</strong> saklanır.
+                Geliştiriciye ait bir bulut veritabanına veya harici sunucuya yüklenmez.
+            </p>
 
-      <h2>5. Analitik (Firebase Analytics / GA4)</h2>
-      <p>
-        Oyun ekonomisini (Yıldız Tozu dengesi, reklam dönüşümü ve mod kullanımı) iyileştirmek için
-        anonim ve toplulaştırılmış kullanım olayları kaydedilebilir. Kişisel kimlik bilgisi
-        toplanmaz.
-      </p>
+            <h2>3. Yerel Wi-Fi QR Aktarımı</h2>
+            <p>
+                TV veya başka bir cihazdan kablosuz kurulum için kullanılan QR ile aktarım özelliği, yalnızca aynı yerel
+                Wi-Fi
+                ağı üzerinde geçici bir yerel HTTP bağlantısı kurar; veriler internet üzerindeki herhangi bir aracı
+                sunucuya iletilmez.
+            </p>
 
-      <h2>6. Veri Silme ve İletişim</h2>
-      <p>
-        Yerel verilerinizi oyun içindeki <em>Sıralama → Veri ve Gizlilik → Verileri Sıfırla</em>
-        seçeneğinden hemen silebilirsiniz. Bulut kayıtlarının veya liderlik tablosu girdilerinin
-        silinmesi için geliştirici e-posta adresi üzerinden bizimle iletişime geçebilirsiniz.
-      </p>
+            <h2>4. Reklamlar, Google AdMob ve UMP Rıza Yönetimi</h2>
+            <p>
+                Ücretsiz <strong>Android telefon ve tablet</strong> sürümlerinde liste içi yerel reklamlar için
+                <strong>Google AdMob</strong> ve Avrupa Ekonomik Alanı / Birleşik Krallık / İsviçre kullanıcıları
+                için <strong>Google User Messaging Platform (UMP)</strong> kullanılır. Bu kapsamda reklam sunumu,
+                ölçümleme ve sahtekarlığın önlenmesi amacıyla <strong>Google Reklam Kimliği</strong> (Advertising ID),
+                <strong>IP adresi üzerinden yaklaşık konum</strong> (GPS/tam konum toplanmaz), reklam ve uygulama
+                etkileşimleri ile tanılama (diagnostics) verileri
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google'ın
+                    Gizlilik Politikası</a> uyarınca ve şifreli bağlantı üzerinden işlenebilir. Rızaya tabi bölgelerde
+                reklam tercihlerinizi uygulama içindeki <strong>Ayarlar &gt; Gizlilik ve Reklam Tercihleri</strong>
+                bölümünden dilediğiniz zaman güncelleyebilirsiniz.
+            </p>
+            <p>
+                <strong>Android TV / TV Box cihazlarında</strong> ve <strong>Relax Pro</strong> aktif kullanıcılarında
+                AdMob SDK başlatılmaz ve hiç reklam gösterilmez.
+            </p>
 
-      <hr />
+            <h2>5. Uygulama İçi Satın Alımlar (Google Play Billing)</h2>
+            <p>
+                Pro üyelik satın alımları, abonelikler ve satın alma işlem geçmişiniz tamamen
+                <strong>Google Play Store Faturalandırma</strong> altyapısı üzerinden şifreli olarak işlenir.
+                Kredi kartı veya ödeme bilgileriniz tarafımızca görülmez ve saklanmaz.
+            </p>
 
-      <h1>NOVA FUSE — Privacy Policy</h1>
-      <p class="meta">Last Updated: December 11, 2026 • Package ID: com.novafuse.game</p>
+            <h2>6. Üçüncü Taraf Meta Veri Servisleri</h2>
+            <p>
+                Çalma listenizdeki film veya diziler için afiş, yıl, puan ve özet bilgisi gösterilirken yalnızca medya
+                başlıkları
+                açık meta veri API'lerine (<strong>TMDB</strong>, OMDb, Wikipedia, TVMaze ve iTunes) sorgu olarak
+                gönderilebilir.
+                Bu uygulama TMDB API'sini kullanır ancak TMDB tarafından onaylanmamış veya sertifikalandırılmamıştır.
+            </p>
 
-      <p>
-        NOVA FUSE respects your privacy. This policy explains what data is processed when you play
-        the game and which third-party services are used.
-      </p>
+            <h2>7. Çocukların Gizliliği</h2>
+            <p>
+                Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.
+            </p>
 
-      <h2>1. Local Device Storage</h2>
-      <p>
-        Your game progress, high scores, cosmetics, Stardust (✦) balance, and preferences are
-        stored locally on your device by default.
-      </p>
+            <h2>8. İletişim</h2>
+            <p>
+                Gizlilik politikası veya haklarınız hakkında sorularınız için geliştirici e-posta adresi üzerinden
+                ulaşabilirsiniz:<br>
+                <strong>E-posta:</strong> <em>h.kara95@gmail.com</em>
+            </p>
+        </article>
 
-      <h2>2. Verified Leaderboards &amp; Cloud Sync (Supabase)</h2>
-      <ul>
-        <li>
-          <strong>Ranked Daily Leaderboard:</strong> When you submit a score, your chosen Pilot
-          Name, anonymous random player ID (UUID), score, and deterministic action replay log are
-          sent for server-side verification.
-        </li>
-        <li>
-          <strong>Cross-Platform Sync:</strong> When you opt in to Sync Code backup, your profile
-          snapshot is stored under a SHA-256 hash of your sync code.
-        </li>
-      </ul>
+        <article class="card" id="en">
+            <h1>Privacy Policy (EN)</h1>
+            <p class="meta">Application: <strong>Relax IPTV Player</strong> (<code>com.relax.iptvplayer</code>) • Last
+                Updated: November 11, 2026</p>
 
-      <h2>3. Advertising &amp; Consent (Google AdMob &amp; UMP)</h2>
-      <p>
-        Optional rewarded ads and infrequent end-of-game interstitial ads on Android are served by
-        Google AdMob. In the EEA and applicable regions, Google UMP consent is requested before ad
-        requests. You can update your choice anytime via
-        <em>Settings → Ad &amp; Privacy Preferences</em>.
-      </p>
+            <p>
+                This Privacy Policy explains how information is handled when you use <strong>Relax IPTV Player</strong>
+                on
+                Android phones, tablets, and Android TV devices.
+            </p>
 
-      <h2>4. Google Play Games &amp; Google Play Billing</h2>
-      <p>
-        If you sign in with Google Play Games, achievements, leaderboards, and cloud saves are
-        handled by Google Play Services. One-time Cosmic Supporter purchases are processed by
-        Google Play Billing; we never see or store payment details.
-      </p>
+            <h2>1. Pure Media Player Notice</h2>
+            <p>
+                Relax IPTV Player is strictly a technical media player. It does not include, host, supply, or sell any
+                TV channels, movies, series, live streams, or playlists. You are solely responsible for the legality
+                of the media sources you choose to load.
+            </p>
 
-      <h2>5. Analytics (Firebase Analytics / GA4)</h2>
-      <p>
-        Anonymous, aggregated gameplay and economy events (e.g., Stardust earn/spend and ad
-        completion rates) may be logged to balance the game. No personally identifiable information
-        is collected.
-      </p>
+            <h2>2. Local On-Device Storage</h2>
+            <p>
+                Your M3U links, local playlist files, Xtream host credentials, favorites, playback progress, EPG
+                reminders,
+                parental control PINs, and app settings are stored <strong>exclusively locally on your device</strong>.
+                We do not operate a developer backend server and never collect or upload your playlists or credentials.
+            </p>
 
-      <h2>6. Data Deletion</h2>
-      <p>
-        You can erase all local progress at any time via <em>Leaderboard → Data &amp; Privacy →
-        Reset Data</em>. To request deletion of server-stored leaderboard or cloud sync entries,
-        contact the developer via the Google Play Store support email.
-      </p>
+            <h2>3. Local Wi-Fi QR Transfer</h2>
+            <p>
+                When sending a playlist link or credentials via QR code from a phone or computer, data is transferred
+                directly
+                over your local Wi-Fi network without passing through any remote cloud server.
+            </p>
+
+            <h2>4. Advertising &amp; Consent (Google AdMob &amp; UMP)</h2>
+            <p>
+                On free <strong>Android phone and tablet</strong> versions, the app integrates
+                <strong>Google AdMob</strong> for inline native ads and Google's
+                <strong>User Messaging Platform (UMP)</strong> for consent management. For ad delivery, analytics, and
+                fraud prevention, Google may process device identifiers (<strong>Google Advertising ID</strong>),
+                <strong>approximate location inferred from IP address</strong> (GPS/precise location is never
+                collected), app/ad interactions, and diagnostic data over encrypted connections in accordance with
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy
+                    Policy</a>. Where required, you can update your ad consent anytime inside
+                <strong>Settings &gt; Privacy &amp; Ad Preferences</strong>.
+            </p>
+            <p>
+                <strong>Android TV / TV Box devices</strong> and <strong>Relax Pro</strong> users are completely ad-free
+                and do not initialize the AdMob SDK.
+            </p>
+
+            <h2>5. In-App Purchases</h2>
+            <p>
+                All Pro purchases, subscriptions, and purchase history verification are processed securely over
+                encrypted connections through <strong>Google Play Billing</strong>. We do not have access to your
+                payment card or financial account details.
+            </p>
+
+            <h2>6. Metadata APIs &amp; Attribution</h2>
+            <p>
+                To display posters, ratings, cast, or summaries for movies and series in your library, media titles may
+                be queried
+                against third-party metadata services including <strong>TMDB</strong>, OMDb, Wikipedia, TVMaze, and
+                iTunes.
+                This product uses the TMDB API but is not endorsed or certified by TMDB.
+            </p>
+
+            <h2>7. Children's Privacy</h2>
+            <p>
+                This app is not directed toward children under 13 and does not knowingly collect personal data from
+                children.
+            </p>
+
+            <h2>8. Contact</h2>
+            <p>
+                If you have questions regarding privacy or data practices, please contact:<br>
+                <strong>Email:</strong> <em>h.kara95@gmail.com</em>
+            </p>
+        </article>
     </main>
-  </body>
+</body>
+
 </html>
