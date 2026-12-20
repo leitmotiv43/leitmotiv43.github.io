@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Parkix — Privacy Policy / Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #0d1736;
+      --surface: #ffffff;
+      --surface-soft: #f1f5f9;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+      --danger: #b91c1c;
+      --danger-soft: #fef2f2;
+      --border: #cbd5e1;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #0d1736 0%, #1e3a8a 100%);
+      color: var(--ink);
+      line-height: 1.55;
+      min-height: 100vh;
+      padding: 24px 16px 40px;
+    }
+
+    body.embed {
+      background: #ffffff;
+      padding: 12px 14px 18px;
+      min-height: auto;
+    }
+
+    .shell {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(2, 6, 23, 0.35);
+    }
+
+    body.embed .shell {
+      border-radius: 0;
+      box-shadow: none;
+      max-width: 100%;
+    }
+
+    .hero {
+      padding: 24px 24px 20px;
+      background: linear-gradient(135deg, #1d4ed8 0%, #0284c7 100%);
+      color: #ffffff;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    body.embed .hero {
+      display: none;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      letter-spacing: 0.01em;
+    }
+
+    .hero p {
+      margin: 4px 0 0;
+      font-size: 0.92rem;
+      opacity: 0.92;
+    }
+
+    .lang-bar {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 4px;
+      border-radius: 999px;
+      gap: 4px;
+    }
+
+    body.embed .lang-bar-embed {
+      display: inline-flex;
+      background: var(--surface-soft);
+      padding: 3px;
+      border-radius: 999px;
+      gap: 3px;
+      margin-bottom: 12px;
+    }
+
+    .lang-bar-embed {
+      display: none;
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: #ffffff;
+      color: #0f172a;
+    }
+
+    .lang-bar-embed .lang-btn {
+      color: #334155;
+      font-size: 0.78rem;
+      padding: 4px 11px;
+    }
+
+    .lang-bar-embed .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    main {
+      padding: 24px;
+    }
+
+    body.embed main {
+      padding: 0;
+    }
+
+    .meta {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      font-size: 1.08rem;
+      margin: 20px 0 8px;
+      color: #0f172a;
+      border-bottom: 2px solid var(--surface-soft);
+      padding-bottom: 4px;
+    }
+
+    p, li {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin: 6px 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 6px 0 10px;
+    }
+
+    .callout {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--danger-soft);
+      border: 1px solid #fecaca;
+    }
+
+    .callout h2 {
+      margin: 0 0 6px;
+      border: 0;
+      padding: 0;
+      color: var(--danger);
+    }
+
+    .callout p {
+      color: #7f1d1d;
+    }
+
+    footer {
+      padding: 14px 24px;
+      background: var(--surface-soft);
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    body.embed footer {
+      margin-top: 14px;
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div>
+        <h1>PARKIX — Privacy Policy</h1>
+        <p>Bus Jam Traffic Puzzle · Otobüs Trafik Bulmaca</p>
+      </div>
+      <div class="lang-bar" role="tablist" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="tr">Türkçe</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="lang-bar-embed" role="tablist" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="tr">Türkçe</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+      </div>
+
+      <article id="doc-tr">
+        <span class="meta">Son güncelleme: 20 Aralık 2026</span>
+        <p>
+          <strong>Parkix</strong> (“Oyun”), Hüseyin Kara tarafından geliştirilmiştir. Bu gizlilik politikası,
+          Parkix’i Android veya web üzerinden oynarken hangi verilerin işlendiğini, neden kullanıldığını ve
+          verilerinizi nasıl kontrol edebileceğinizi açıklar.
+        </p>
+
+        <h2>1. Cihazda Saklanan Yerel Veriler</h2>
+        <p>
+          Oyun ilerlemeniz (seviye, altın, güçlendiriciler, açılan dünyalar, garaj kozmetikleri, günlük ödül serisi,
+          ses ve dil tercihleri) varsayılan olarak <strong>yalnızca kendi cihazınızda</strong> saklanır.
+        </p>
+
+        <h2>2. Reklamlar (Google AdMob &amp; UMP/GDPR)</h2>
+        <p>
+          Oyun, isteğe bağlı ödüllü reklamları ve seviye arası geçiş reklamlarını göstermek için Google AdMob SDK’sını
+          kullanır. AdMob, reklam sunumu, sıklık sınırı ve dolandırıcılık önleme amacıyla cihaz reklam kimliğini
+          (<code>AD_ID</code>) ve temel etkileşim verilerini işleyebilir.
+        </p>
+        <p>
+          Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve İsviçre’deki oyuncular için reklam istekleri öncesinde
+          Google UMP onay formu gösterilir. İzin tercihlerinizi dilediğiniz zaman oyun içindeki
+          <strong>Ayarlar → Gizlilik &amp; Veri → Reklam Gizlilik Ayarları</strong> bölümünden güncelleyebilirsiniz.
+        </p>
+
+        <h2>3. Uygulama İçi Satın Alımlar (Google Play Billing)</h2>
+        <p>
+          VIP reklamsız paket ve altın/güçlendirici paketleri doğrudan <strong>Google Play Billing</strong> üzerinden
+          işlenir. Kart veya banka bilgileriniz tarafımızca görülmez ve sunucularımızda saklanmaz.
+        </p>
+
+        <h2>4. Google Play Games Services</h2>
+        <p>
+          İsteğe bağlı olarak Google Play Games’e giriş yaptığınızda başarılar, bulut kaydı ve görünen oyuncu adınız
+          Google Play Games hizmetleriyle eşitlenebilir.
+        </p>
+
+        <h2>5. İsteğe Bağlı Bulut Eşitleme &amp; Rush Time Sıralaması</h2>
+        <ul>
+          <li><strong>Bulut Kayıt:</strong> Yalnızca Ayarlar ekranından eşitleme kodu oluşturup eşitlediğinizde ilerlemeniz şifreli bağlantı (HTTPS) üzerinden Supabase altyapısına kaydedilir; eşitleme kodu SHA-256 ile özetlenir.</li>
+          <li><strong>Rush Time Sıralaması:</strong> Bir Rush Time turunu tamamladığınızda seçtiğiniz kaptan adı, anonim oyuncu kimliği, skor ve tekrar doğrulama günlüğü (anti-cheat) günlük sıralama tablosu için gönderilebilir.</li>
+        </ul>
+
+        <h2>6. Çocukların Gizliliği</h2>
+        <p>
+          Parkix genel izleyici kitlesine yöneliktir ve 13 yaş altındaki çocuklardan bilerek kişisel kimlik bilgisi
+          toplamaz.
+        </p>
+
+        <div class="callout" id="delete-data">
+          <h2>7. Verilerinizi Silme Hakkı</h2>
+          <p>
+            Tüm yerel ilerlemenizi ve varsa bulut eşitleme / sıralama kayıtlarınızı kalıcı olarak silmek için oyun
+            içinde <strong>Ayarlar → Gizlilik &amp; Veri → Verilerimi Sil</strong> seçeneğini kullanabilirsiniz.
+            Bu işlem cihazdaki kayıtları temizler ve bağlı bulut profilini <code>delete_cloud_profile</code>
+            işlemiyle kalıcı olarak kaldırır.
+          </p>
+        </div>
+
+        <h2>8. İletişim</h2>
+        <p>
+          Gizlilik veya veri talepleriniz için Google Play mağaza sayfasındaki geliştirici e-posta adresinden
+          bizimle iletişime geçebilirsiniz.
+        </p>
+      </article>
+
+      <article id="doc-en" hidden>
+        <span class="meta">Last updated: December 20, 2026</span>
+        <p>
+          <strong>Parkix</strong> (“the Game”) is developed by Hüseyin Kara. This Privacy Policy explains what data
+          is processed when you play Parkix on Android or web, why it is used, and how you can manage or delete it.
+        </p>
+
+        <h2>1. Local On-Device Storage</h2>
+        <p>
+          By default, your game progress (levels, coins, boosters, unlocked worlds, garage cosmetics, daily streak,
+          audio and language preferences) is stored <strong>locally on your device</strong>.
+        </p>
+
+        <h2>2. Advertising (Google AdMob &amp; UMP/GDPR)</h2>
+        <p>
+          The Game uses Google AdMob SDK for optional rewarded videos and interstitial ads. AdMob may process your
+          device Advertising ID (<code>AD_ID</code>) and basic ad interaction signals for ad delivery, frequency
+          capping, and fraud prevention.
+        </p>
+        <p>
+          For players in the EEA, UK, and Switzerland, Google’s certified UMP consent form is presented before ads
+          are requested. You may revisit your choice anytime via
+          <strong>Settings → Privacy &amp; Data → Ad Privacy Settings</strong> inside the Game.
+        </p>
+
+        <h2>3. In-App Purchases (Google Play Billing)</h2>
+        <p>
+          No-Ads VIP and coin/booster bundles are processed strictly through <strong>Google Play Billing</strong>.
+          We never receive, see, or store your payment card or banking credentials.
+        </p>
+
+        <h2>4. Google Play Games Services</h2>
+        <p>
+          When you sign in to Google Play Games, achievements, cloud snapshots, and your public gamer display name
+          may sync via Google Play Games Services.
+        </p>
+
+        <h2>5. Optional Cloud Sync &amp; Rush Time Leaderboard</h2>
+        <ul>
+          <li><strong>Cloud Save:</strong> Only when you generate or enter a sync code in Settings is your progress transferred over HTTPS to our Supabase backend; sync codes are SHA-256 hashed.</li>
+          <li><strong>Rush Time Leaderboard:</strong> When you finish a Rush Time run, your chosen captain name, anonymous player ID, score, and replay verification log (anti-cheat) may be submitted for daily ranking.</li>
+        </ul>
+
+        <h2>6. Children’s Privacy</h2>
+        <p>
+          Parkix is intended for a general audience and does not knowingly collect personally identifiable information
+          from children under 13.
+        </p>
+
+        <div class="callout">
+          <h2>7. Data Deletion</h2>
+          <p>
+            You can permanently delete all local progress and any associated cloud save / leaderboard records directly
+            inside the Game under <strong>Settings → Privacy &amp; Data → Delete My Data</strong>. This wipes local
+            storage and invokes our <code>delete_cloud_profile</code> endpoint to remove cloud data.
+          </p>
+        </div>
+
+        <h2>8. Contact</h2>
+        <p>
+          For privacy questions or data deletion requests, please contact the developer via the support email listed
+          on the Parkix Google Play Store listing.
+        </p>
+      </article>
+    </main>
+
+    <footer>
+      Parkix · Developer: Hüseyin Kara · Encrypted in transit (HTTPS)
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get('embed') === '1') {
+        document.body.classList.add('embed');
+      }
+      var rawLang = (params.get('lang') || navigator.language || 'en').toLowerCase();
+      var initial = rawLang.indexOf('tr') === 0 ? 'tr' : 'en';
+
+      function setLang(lang) {
+        var isTr = lang === 'tr';
+        document.documentElement.lang = isTr ? 'tr' : 'en';
+        document.getElementById('doc-tr').hidden = !isTr;
+        document.getElementById('doc-en').hidden = isTr;
+        var buttons = document.querySelectorAll('.lang-btn');
+        for (var i = 0; i < buttons.length; i++) {
+          var b = buttons[i];
+          if (b.getAttribute('data-lang') === (isTr ? 'tr' : 'en')) {
+            b.classList.add('active');
+          } else {
+            b.classList.remove('active');
+          }
+        }
+      }
+
+      var btns = document.querySelectorAll('.lang-btn');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].addEventListener('click', function () {
+          setLang(this.getAttribute('data-lang'));
+        });
+      }
+      setLang(initial);
+    })();
+  </script>
+</body>
+</html>
